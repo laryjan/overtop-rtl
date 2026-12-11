@@ -1,0 +1,528 @@
+.navbar-brand {
+  margin-right: 0;
+}
+
+.overtop-nav::before {
+  right: -20px;
+  left: 0;
+}
+.overtop-nav .navbar ul {
+  padding-right: 0;
+}
+.overtop-nav .navbar .navbar-nav .nav-item:first-child a {
+  margin-right: 0;
+  margin-left: 16px;
+}
+.overtop-nav .navbar .navbar-nav .nav-item:last-child a {
+  margin-left: 0;
+  margin-right: 16px;
+}
+.overtop-nav .navbar .navbar-nav .nav-item .dropdown-menu {
+  right: 0;
+  left: auto;
+  text-align: right;
+}
+.overtop-nav .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu {
+  right: 220px;
+  left: auto;
+}
+
+.check-content .form-group i {
+  left: 16px;
+  right: auto;
+}
+
+.nice-select {
+  padding-right: 18px;
+  padding-left: 30px;
+  text-align: right !important;
+}
+.nice-select:after {
+  left: 12px;
+  right: auto;
+}
+.nice-select .option {
+  text-align: right;
+}
+
+.about-content {
+  padding-left: 20px;
+  padding-right: 0;
+}
+.about-content .about-btn i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.room-slider .room-item .room-image .night-btn .default-btn-one {
+  left: 15px;
+  right: auto;
+}
+.room-slider .room-item .room-content .room-btn i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.reception-shape-image {
+  right: -92px;
+  left: auto;
+}
+
+.reception-item .reception-list {
+  padding-right: 0;
+}
+.reception-item .reception-list i {
+  margin-left: 4px;
+  margin-right: 0;
+  float: right;
+  position: relative;
+  top: -3px;
+}
+.reception-item .reception-btn i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.convention-shape-image {
+  left: -92px;
+  right: auto;
+}
+
+.convention-item .convention-list {
+  padding-right: 0;
+}
+.convention-item .convention-list i {
+  margin-left: 4px;
+  margin-right: 0;
+  float: right;
+  position: relative;
+  top: -3px;
+}
+.convention-item .convention-btn i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.top-services-box {
+  padding-right: 100px;
+  padding-left: 0;
+}
+.top-services-box img {
+  right: 0;
+  left: auto;
+}
+
+.design-shape img {
+  left: -25px;
+  right: auto;
+}
+
+.tabs-area {
+  right: 0;
+  left: 0;
+}
+.tabs-area #tabs li {
+  padding-left: 28px;
+  padding-right: 0;
+}
+
+.tabs-list {
+  padding-right: 0;
+}
+.tabs-list li {
+  margin-right: 50px;
+  margin-left: 0;
+}
+.tabs-list li:first-child {
+  margin-right: 30px;
+  margin-left: 0;
+}
+.tabs-list li::before {
+  right: -30px;
+  left: auto;
+}
+
+.tabs-btn .tabs-btn-one i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.slick-slide {
+  float: right;
+}
+
+.blog-slider .blog-item .blog-content .blog-list {
+  padding-right: 0;
+}
+.blog-slider .blog-item .blog-content .blog-list li {
+  margin-left: 25px;
+  margin-right: 0;
+}
+.blog-slider .blog-item .blog-content .blog-list li:last-child {
+  margin-left: 0;
+}
+.blog-slider .blog-item .blog-content .blog-list i {
+  margin-left: 4px;
+  margin-right: 0;
+  float: right;
+}
+.blog-slider .blog-item .blog-content .blog-btn .blog-btn-one i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.partner-section .partner-slider .partner-item {
+  padding-right: 0;
+}
+
+.fooetr-item ul {
+  padding-right: 0;
+}
+.fooetr-item ul li {
+  margin-left: 10px;
+  margin-right: 0;
+}
+.fooetr-item ul li:last-child {
+  margin-left: 0;
+}
+.fooetr-item ul li span {
+  margin-left: 4px;
+  margin-right: 0;
+}
+
+.footer-list {
+  padding-right: 0;
+}
+
+.footer-info i {
+  margin-left: 4px;
+  margin-right: 0;
+}
+
+.footer-bottom-content {
+  text-align: center;
+}
+
+.footer-bottom-links {
+  text-align: center;
+}
+
+.back-to-top {
+  left: 1.5%;
+  right: auto;
+}
+
+.room-area .room-slider .room-item .room-image .night-btn .default-btn-one {
+  left: 15px;
+  right: auto;
+}
+.room-area .room-slider .room-item .room-content .room-btn i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.memory-image img {
+  right: -60px;
+  left: auto;
+}
+
+.dot-image img {
+  right: -28px;
+  left: auto;
+}
+
+.memory-item::before {
+  right: -20px;
+  left: auto;
+}
+.memory-item::after {
+  right: -34px;
+  left: auto;
+}
+.memory-item .memory-btn i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.counter-area {
+  margin-left: auto;
+  margin-right: 0;
+}
+
+.counter-img-wrapper .counter-img-2 img {
+  left: 65px;
+  right: auto;
+}
+
+.room-page-section .room-item .room-image .night-btn .default-btn-one {
+  left: 15px;
+  right: auto;
+}
+.room-page-section .room-item .room-content .room-btn i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.single-leave-reply .form-group i {
+  left: 16px;
+  right: auto;
+}
+
+.image-list {
+  padding-right: 0;
+}
+
+.single-room-content .star-list {
+  padding-right: 0;
+}
+
+.popular-room-section .popular-slider .room-item .room-image .night-btn .default-btn-one {
+  left: 15px;
+  right: auto;
+}
+.popular-room-section .popular-slider .room-item .room-content .room-btn i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.list-unstyled {
+  text-align: right;
+}
+
+.gallery-page-section .filter-menu li {
+  margin-left: 10px;
+  margin-right: 0;
+}
+
+.list-unstyled {
+  padding-right: 0;
+}
+
+.faq-accordion .accordion .accordion-item .accordion-title {
+  padding: 12px 53px 12px 20px;
+}
+.faq-accordion .accordion .accordion-item .accordion-title i {
+  right: 0;
+  left: auto;
+}
+
+.coming-soon-content form .submit-btn {
+  left: 3px;
+  right: auto;
+}
+
+.newsletterForm .newsletter-btn-one {
+  left: 0;
+  right: auto;
+}
+
+.blog-page-section .blog-item .blog-content .blog-list {
+  padding-right: 0;
+}
+.blog-page-section .blog-item .blog-content .blog-list li {
+  margin-left: 25px;
+  margin-right: 0;
+}
+.blog-page-section .blog-item .blog-content .blog-list li:last-child {
+  margin-left: 0;
+}
+.blog-page-section .blog-item .blog-content .blog-list li i {
+  margin-left: 4px;
+  margin-right: 0;
+  float: right;
+}
+.blog-page-section .blog-item .blog-content .blog-btn .blog-btn-one i {
+  margin-right: 5px;
+  margin-left: 0;
+}
+
+.sidebar .widget.widget-search form button {
+  left: 0;
+  right: auto;
+}
+.sidebar .widget.widget-recent-entries ul li {
+  padding-right: 100px;
+  padding-left: 0;
+}
+.sidebar .widget.widget-recent-entries ul li a img {
+  right: 0;
+  left: auto;
+}
+.sidebar .widget.widget-recent-entries ul li i {
+  float: right;
+  margin-left: 5px;
+  margin-right: 0;
+}
+.sidebar .widget.widget-categories ul li i {
+  float: right;
+  margin-left: 5px;
+  margin-right: 0;
+}
+
+.blog-details .article-content .blog-list li {
+  margin-left: 25px;
+  margin-right: 0;
+}
+.blog-details .article-content .blog-list li:last-child {
+  margin-left: 0;
+}
+.blog-details .article-content .blog-list i {
+  margin-left: 4px;
+  margin-right: 0;
+}
+.blog-details .article-content .blockquote {
+  padding-right: 100px;
+  padding-left: 0;
+}
+.blog-details .article-content .blockquote i {
+  right: 30px;
+  left: auto;
+}
+
+.post-comments .single-comment {
+  padding-right: 95px;
+  padding-left: 0;
+}
+.post-comments .single-comment .comment-img {
+  right: 0;
+  left: auto;
+}
+.post-comments .single-comment.left-m {
+  margin-right: 85px;
+  margin-left: 0;
+}
+.post-comments .single-comment .comment-content a {
+  left: 0;
+  right: auto;
+}
+
+.footer-info {
+  padding-right: 0;
+}
+
+.convention-item .convention-shape-image {
+  left: -92px;
+  right: auto;
+}
+
+/*
+Responsive CSS
+============================*/
+@media only screen and (max-width: 767px) {
+  .mean-container a.meanmenu-reveal {
+    left: 15px !important;
+    right: auto !important;
+  }
+  .mean-container .mean-nav ul li a {
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    width: 90%;
+    text-align: left;
+    left: 0;
+    right: auto;
+  }
+  .overtop-mobile-nav .logo {
+    right: 15px !important;
+    left: auto !important;
+  }
+  .banner-area {
+    overflow: hidden !important;
+  }
+  .top-services-box {
+    padding-right: 80px !important;
+    padding-left: 0 !important;
+  }
+  .tabs-area #tabs li {
+    padding-left: 16px !important;
+    padding-right: 0 !important;
+  }
+  .tabs-list li {
+    margin-right: 30px !important;
+    margin-left: 0 !important;
+  }
+  .blog-slider .blog-item .blog-content .blog-list li {
+    margin-left: 20px !important;
+    margin-right: 0 !important;
+  }
+  .blog-slider .blog-item .blog-content .blog-list li:last-child {
+    margin-left: 0 !important;
+  }
+  .fooetr-item {
+    text-align: right !important;
+  }
+  .memory-image img {
+    right: 0 !important;
+  }
+  .blog-page-section .blog-item .blog-content .blog-list li {
+    margin-left: 12px !important;
+    margin-right: 0 !important;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .mean-container a.meanmenu-reveal {
+    left: 15px !important;
+    right: auto !important;
+  }
+  .mean-container .mean-nav ul li a {
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    width: 90%;
+    text-align: left;
+    left: 0;
+    right: auto;
+  }
+  .overtop-mobile-nav .logo {
+    right: 15px !important;
+    left: auto !important;
+  }
+  .banner-area {
+    overflow: hidden !important;
+  }
+  .top-services-box {
+    padding-right: 80px !important;
+    padding-left: 0 !important;
+  }
+  .tabs-area #tabs li {
+    padding-left: 16px !important;
+    padding-right: 0 !important;
+  }
+  .blog-slider .blog-item .blog-content .blog-list li {
+    margin-left: 20px !important;
+    margin-right: 0 !important;
+  }
+  .blog-slider .blog-item .blog-content .blog-list li:last-child {
+    margin-left: 0 !important;
+  }
+  .fooetr-item {
+    text-align: right !important;
+  }
+  .memory-image img {
+    right: 0 !important;
+  }
+  .sidebar .widget.widget-recent-entries ul li {
+    padding-right: 0 !important;
+  }
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .banner-area {
+    overflow: hidden !important;
+  }
+  .top-services-box {
+    padding-right: 80px !important;
+    padding-left: 0 !important;
+  }
+  .tabs-area #tabs li {
+    padding-left: 16px !important;
+    padding-right: 0 !important;
+  }
+  .tabs-list li {
+    margin-right: 30px !important;
+    margin-left: 0 !important;
+  }
+  .design-shape img {
+    left: 0 !important;
+    right: auto !important;
+  }
+}/*# sourceMappingURL=rtl.css.map */
